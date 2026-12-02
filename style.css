@@ -3,7 +3,7 @@
     padding: 0;
     box-sizing: border-box;
 }
- body{
+ main{
     font-family: 'Poppins', sans-serif;
     background-color: #f5f5f5;
  }
@@ -11,8 +11,8 @@
  section1{
     justify-content: center;
     align-items: center;
-    min-height: 100vh;
-    color:black
+    min-height: 1000vh;
+   
    
  }
 nav{
@@ -28,20 +28,23 @@ nav ul{
     align-items: center;
     gap: 50px;
     font-family: sans-serif;
+    
 }
 nav a{
     text-decoration:none
+    
 }
 ul li{
+     color: #000000;
     list-style: none;
     border: 1px solid #ffffff; 
     border-radius: 1rem;
-    color: #ffffff;
     font-size: 14px;  
     font-weight: bolder;
+   
 }
 nav ul :hover{
-    color: #000000;
+    color: #1957dd;
     transition: 0.05s;
     transform: scale(1.3);
     
@@ -56,7 +59,7 @@ nav ul :hover{
 .hero h1{
     padding: 5px 0;
     font-size: 50px;
-    font-weight: bolder;
+    font-weight: bold;
 }
 
 .hero p{
@@ -64,12 +67,44 @@ nav ul :hover{
     font-size: 12px;
     color: #000000;
 }
-.nav right{
-    padding: 1.5rem 1rem;
-    border: 1px solid #d1d5db;
-    color: #000000;
-    border-radius: 1rem;
-    
+.nav btn {
+  display: inline-flex;
+  align-items: center;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 999px;
+  padding: 4px;
+  gap: 2px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.btn1 {
+  background: #dce6df;
+  color: #111;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn2 {
+  background: transparent;
+  color: #111;
+  border: 1px solid #d1d5db;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.cta{
+ background: #111;
+  color: #fff;
+  text-decoration: none;
+  padding: 9px 18px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 500;
 }
 
 .region-box {
@@ -95,4 +130,54 @@ nav ul :hover{
   font-weight: 500;
 } 
 
+/* section 2 aya halkan ka bilabmaysa css keega */
 
+#section-2.section-2 {
+  background-color: #ffffff;
+  padding: 64px 24px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+#section-2 .container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+#section-2 .trust-label {
+  text-align: center;
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 28px;
+}
+
+#section-2 .logos-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 72px;
+  color: #111827;
+  font-weight: 600;
+}
+
+#section-2 .statement {
+  font-size: 40px;
+  line-height: 1.15;
+  font-weight: 500;
+  color: #111827;
+  max-width: 920px;
+  margin: 0;
+}
+.logos-row{
+  animation: scroll-logo-track 25s linear infinite;
+}
+
+@keyframes scroll-logo-track {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
