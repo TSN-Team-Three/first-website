@@ -281,6 +281,158 @@ nav ul :hover{
   margin: 0;
 }
 
+
+/*css 2 */
+header{
+    text-align: center;
+    margin-top: 20px;
+  
+}
+#solution-head{
+       margin-left: 110px;
+       font-size: 50px;
+         margin-bottom: 15px;
+}
+
+.Sawiraanta {
+    display: flex;
+    justify-content: center;
+    gap: 13px;
+     
+  
+}
+.Sawiraanta img {
+     width: 24%;
+      border-radius: 12px;
+}
+.Sawiraanta2{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+      justify-content: center;
+ }
+ .Sawiraanta2 img {
+   
+    border-radius: 12px;
+}
+#case_info  {
+    
+   text-align: center;
+  
+}
+#case_info img{
+     width: 87%;
+}
+#case_info h2{
+      margin-left: 100px;
+        text-align: left;
+
+}
+.Payment-info{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    
+
+
+}
+#payment-text h1{
+    margin-left: 33px;
+    margin-bottom: 66px;
+}
+#payment-text h2 ,
+#payment-text h3,
+#payment-text h6{
+    text-align: center;
+   
+}
+#payment-text p{
+    font-size: 11px;
+}
+
+#payment-img img {
+    width: 90%;
+    margin-top: 129px;
+   
+}
+
+
+
+
+
+#payment-text h3 {
+    text-align: center;
+    color: #777;
+}
+
+
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 25px;
+    }
+
+    #solution-head {
+        margin-left: 20px;
+        font-size: 32px;
+    }
+
+   
+    .Sawiraanta img {
+        width: 30%;
+    }
+
+    .Sawiraanta2 img {
+        width: 45%;
+    }
+    #case_info h2{
+      font-size: 22px;
+      text-align: left;
+        margin-left: 20px;
+      
+    }
+    #case_info img {
+        width: 95%;
+    }
+    
+    @media (max-width: 768px) {
+    .Payment-info {
+        width: 100%;
+       
+        gap: 20px;
+    }
+
+    #payment-img img {
+        width: 90%;
+        height: auto;
+    }
+
+    #payment-text {
+        width: 90%;
+    }
+
+    #payment-text h1 {
+        font-size: 25px;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    #payment-text h2 {
+        font-size: 18px;
+    }
+
+    #payment-text h6 {
+        font-size: 12px;
+    }
+
+    #payment-text h3 {
+        font-size: 16px;
+    }
+}
+}
+
+
 @media (max-width: 900px) {
   .soft-cards {
     grid-template-columns: repeat(2, 1fr);
