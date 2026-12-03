@@ -402,7 +402,7 @@ header{
        
         gap: 20px;
     }
-
+   
     #payment-img img {
         width: 90%;
         height: auto;
@@ -410,6 +410,7 @@ header{
 
     #payment-text {
         width: 90%;
+      
     }
 
     #payment-text h1 {
@@ -427,7 +428,8 @@ header{
     }
 
     #payment-text h3 {
-        font-size: 16px;
+        font-size: 170px;
+       
     }
 }
 }
@@ -514,7 +516,7 @@ header{
 .cards-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 15px;
+  gap: 10px;
 }
 
 .card {
@@ -537,6 +539,10 @@ header{
   height: 100%;
   object-fit: cover;
   display: block;
+  transition: transform 0.3s ease;
+}
+.image:hover{
+  transform: scale(1.04);
   transition: transform 0.3s ease;
 }
 
