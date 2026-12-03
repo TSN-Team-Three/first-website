@@ -205,7 +205,7 @@ nav ul :hover{
   justify-content: space-between;
 }
 
-/* Cinwaanka sare */
+
 .soft-header {
   position: relative;
   z-index: 2;
@@ -230,7 +230,7 @@ nav ul :hover{
   margin: 0 auto;
 }
 
-/* Gacanta dhex fadhida */
+
 .soft-hand {
   position: relative;
   z-index: 1;
@@ -240,7 +240,7 @@ nav ul :hover{
   display: block;
 }
 
-/* Afarta kaar ee isku xiga */
+
 .soft-cards {
   position: relative;
   z-index: 3;
@@ -460,3 +460,133 @@ header{
   transform: translateY(-8px);
   transition: transform 0.6s ease;
 }
+
+/* section 10 aya ka bilabaya */
+
+.section10{
+  max-width: 1200px;
+  margin: 0 auto;
+  
+}
+
+.header-row {
+  padding: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.header-row h2 {
+  padding: 3rem;
+  margin: 0;
+  font-size: 40px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.nav-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid #d1d5db;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.nav-btn.active {
+  background: #111;
+  color: #fff;
+  border-color: #111;
+}
+
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+}
+
+.image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1.05;
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: #e5e7eb;
+  margin-bottom: 14px;
+}
+
+.image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.card:hover .image-wrapper img {
+  transform: scale(1.04);
+}
+
+.plus-btn {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: none;
+  font-size: 18px;
+  font-weight: 500;
+  color: #111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  cursor: pointer;
+}
+
+.card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #111;
+}
+
+.card p {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.4;
+}
+
+/* Shaashadaha yaryar (Mobile & Tablet) */
+@media (max-width: 900px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
