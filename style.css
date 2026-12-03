@@ -779,9 +779,9 @@ header{
   }
 }
 
-/* section13 ayaa ka bilaabaya css kiisa*/
+/* section12 ayaa ka bilaabaya css kiisa*/
 
-.section13 {
+.section12 {
   max-width: 1200px;
   margin: 0 auto;
   padding: 40px 20px;
@@ -892,21 +892,21 @@ header{
   border-radius: 6px;
   font-weight: 500;
 }
-/* section 14 css*/
+/* section 13 css*/
 
-.section14{
+.section13{
   text-align: center;
 }
-.section14 h1{
+.section13 h1{
 color: #4C514E;
 margin-bottom: 22px;
 font-size: 50px;
 }
-.section14 p{
+.section13 p{
   line-height: 1.5;
   font-size: 15px;
 }
-.section14 button{
+.section13 button{
   color: white;
   background-color: black;
   border-radius: 14px;
@@ -916,22 +916,22 @@ font-size: 50px;
   margin: auto;
   margin-top: 12px;
 }
-.section14 button:hover{
+.section13 button:hover{
   cursor: pointer;
   transform: scale(1.05);
 }
 
 @media screen and (max-width: 768px) {
 
-    .section14 h1 {
+    .section13 h1 {
         font-size: 28px;
     }
 
-    .section14 p {
+    .section13 p {
         font-size: 14px;
     }
 
-    .section14 img {
+    .section13 img {
         width: 80%;
     }
 
