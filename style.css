@@ -892,6 +892,50 @@ header{
   border-radius: 6px;
   font-weight: 500;
 }
+/* section 14 css*/
+
+.section14{
+  text-align: center;
+}
+.section14 h1{
+color: #4C514E;
+margin-bottom: 22px;
+font-size: 50px;
+}
+.section14 p{
+  line-height: 1.5;
+  font-size: 15px;
+}
+.section14 button{
+  color: white;
+  background-color: black;
+  border-radius: 14px;
+  transition: 0.2s;
+  padding: 0.5rem 1rem;
+  display: block;
+  margin: auto;
+  margin-top: 12px;
+}
+.section14 button:hover{
+  cursor: pointer;
+  transform: scale(1.05);
+}
+
+@media screen and (max-width: 768px) {
+
+    .section14 h1 {
+        font-size: 28px;
+    }
+
+    .section14 p {
+        font-size: 14px;
+    }
+
+    .section14 img {
+        width: 80%;
+    }
+
+}
 
 @media (max-width: 768px) {
   .articles-grid {
