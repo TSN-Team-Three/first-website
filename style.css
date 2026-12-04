@@ -1181,7 +1181,7 @@ font-size: 50px;
 }
  
   
-}
+
 .btn1:hover{
   cursor: pointer;
  
@@ -2214,7 +2214,7 @@ section {
    }
 
 
-@media (max-width: 780px) {
+ @media (min-width: 448px) and (max-width: 1024px) {
   nav { padding: 16px 5%;
      flex-wrap: wrap; 
      gap: 16px; }
@@ -2225,4 +2225,7 @@ section {
     padding: 24px; }
   .cards-wrap { grid-template-columns: 1fr; 
     padding: 1.5rem; }
-}
+} 
+
+
+
