@@ -178,7 +178,7 @@ transition: 0.2s;
   transform: scale(1.05);
 }
 
- .cta{
+ a .cta{
  background: #111;
   color: #fff;
   text-decoration: none;
@@ -188,7 +188,7 @@ transition: 0.2s;
   font-weight: 500;
   transition: 0.2s;
 }
-  .cta:hover{
+   a .cta:hover{
   cursor: pointer;
   transform: scale(1.05);
 }
@@ -212,6 +212,7 @@ transition: 0.2s;
   padding: 8px 14px;
   font-size: 14px;
   transition: 0.2s;
+
 }
 .region-btn:hover{
   cursor: pointer;
@@ -274,6 +275,9 @@ transition: 0.2s;
 }
 .logos-row{
   animation: scroll-logo-track 25s linear infinite;
+}
+.logo{
+  margin-right: 12px;
 }
 
 @keyframes scroll-logo-track {
