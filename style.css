@@ -178,7 +178,7 @@ transition: 0.2s;
   transform: scale(1.05);
 }
 
-.cta{
+ .cta{
  background: #111;
   color: #fff;
   text-decoration: none;
@@ -186,6 +186,11 @@ transition: 0.2s;
   border-radius: 999px;
   font-size: 14px;
   font-weight: 500;
+  transition: 0.2s;
+}
+  .cta:hover{
+  cursor: pointer;
+  transform: scale(1.05);
 }
 .hero img{
  padding: 45px 10px;
@@ -206,9 +211,12 @@ transition: 0.2s;
   border-radius: 999px;
   padding: 8px 14px;
   font-size: 14px;
-  cursor: pointer;
+  transition: 0.2s;
 }
-
+.region-btn:hover{
+  cursor: pointer;
+  transform: scale(1.05);
+}
 
 .contact-btn {
   background: #111;
@@ -218,7 +226,12 @@ transition: 0.2s;
   border-radius: 999px;
   font-size: 14px;
   font-weight: 500;
+  transition: 0.2s;
 } 
+.contact-btn:hover{
+  cursor: pointer;
+  transform: scale(1.05);
+}
 
 /* section 2 aya halkan ka bilabmaysa css keega */
 
